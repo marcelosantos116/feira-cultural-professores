@@ -28,6 +28,13 @@ class TeachersRepository {
         console.log('findByArea::teacher:', teachers)
         return teachers
     }
+    async findBySubject (disciplinas) {
+        await startConnection()
+        const teachers = await TeacherModel.find({ disciplinas })
+        await closeConnection()
+        console.log('findBySubject::teacher:', teachers)
+        return teachers
+    }
 }
 
 module.exports = { TeachersRepository }
