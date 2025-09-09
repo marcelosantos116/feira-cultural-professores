@@ -25,6 +25,12 @@ class TeachersRepositoryInMemory {
         )
         return teachersFound
     }
+    findByAcceptEvaluate () {
+        const teachersFound = teachersTable.filter(
+            teacher => teacher.aceitaAvaliar
+        )
+        return teachersFound
+    }
 }
 
 module.exports = { TeachersRepositoryInMemory }

@@ -22,9 +22,9 @@
 
 # [] Ao cadastrar um professor, a área deve ser sempre cadastrada com os caracteres em lower case
 
-# [] FCP-02: Deve ser possível listar os professores cadastrados no sistema por disciplina.
+# [X] FCP-02: Deve ser possível listar os professores cadastrados no sistema por disciplina.
 
-# [] Deve ser possível listar os professores cadastrados no sistema por aceite de orientação.
+# [] FCP-03: Deve ser possível listar os professores cadastrados no sistema por aceite de orientação.
 
-# [] Deve ser possível listar os professores cadastrados no sistema por aceite de avaliação.
+# [X] FCP-04: Deve ser possível listar os professores cadastrados no sistema por aceite de avaliação.
 
