@@ -35,6 +35,13 @@ class TeachersRepository {
         console.log('findBySubject::teacher:', teachers)
         return teachers
     }
+    async findByAcceptEvaluate () {
+        await startConnection()
+        const teachers = await TeacherModel.find({ aceitaAvaliar: true })
+        await closeConnection()
+        console.log('findByAcceptEvaluate::teacher:', teachers)
+        return teachers
+    }
 }
 
 module.exports = { TeachersRepository }
