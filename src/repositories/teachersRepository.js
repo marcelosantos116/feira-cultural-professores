@@ -42,6 +42,13 @@ class TeachersRepository {
         console.log('findByAcceptEvaluate::teacher:', teachers)
         return teachers
     }
+    async findByAcceptGuidance () {
+        await startConnection()
+        const teachers = await TeacherModel.find({ aceitaOrientar: true })
+        await closeConnection()
+        console.log('findByAcceptEvaluate::teacher:', teachers)
+        return teachers
+    }
 }
 
 module.exports = { TeachersRepository }
