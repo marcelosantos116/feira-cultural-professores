@@ -1,0 +1,230 @@
+type: collection.insomnia.rest/5.0
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1746013776502
+  modified: 1746013776502
+  description: ""
+collection:
+  - name: professores
+    meta:
+      id: fld_9deda37526f64b4fac838c275972c441
+      created: 1756808413805
+      modified: 1756808413805
+      sortKey: -1756808413805
+      description: ""
+    children:
+      - url: "{{ _.baseUrl }}/teachers"
+        name: Consulta de professores
+        meta:
+          id: req_8fff4601449042049bf50ff77c302173
+          created: 1746615310682
+          modified: 1756813455465
+          isPrivate: false
+          description: ""
+          sortKey: -1756808430207
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/10.3.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.baseUrl }}/teachers"
+        name: Novo professor
+        meta:
+          id: req_c6980f0ea71943a58a9e84925daf7c22
+          created: 1750849440913
+          modified: 1757414564141
+          isPrivate: false
+          description: ""
+          sortKey: -1756808430107
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"rm": 12346,
+            	"nome": "Nivaldo",
+            	"area": "informatica",
+            	"disciplinas": [ "SW-II", "TCC" ],
+            	"aceitaAvaliar": true,
+            	"aceitaOrientar": true
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.2.0
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.baseUrl }}/teachers/subject/Matemática"
+        name: Consulta de professores por disciplina
+        meta:
+          id: req_66cc20ebadbf4ac0a5f1dd40c5a5bd39
+          created: 1756810544694
+          modified: 1756813439294
+          isPrivate: false
+          description: ""
+          sortKey: -1756808430157
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/10.3.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.baseUrl }}/teachers/area/informatica"
+        name: Consulta de professores por area
+        meta:
+          id: req_332beb5d58aa4c159badbea3c1ff97f9
+          created: 1756811484991
+          modified: 1756813469563
+          isPrivate: false
+          description: ""
+          sortKey: -1756808430132
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/10.3.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.baseUrl }}/teachers/accept-evaluate"
+        name: Consulta de professores que aceitam avaliar
+        meta:
+          id: req_7f1c97bc182c444282637b256af49dfa
+          created: 1757413619595
+          modified: 1757415948620
+          isPrivate: false
+          description: ""
+          sortKey: -1756808430119.5
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/10.3.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.baseUrl }}/teachers/accept-guidance"
+        name: Consulta de professores que aceitam orientar
+        meta:
+          id: req_52efc737139b4fdb8dd80c626dbbd0b0
+          created: 1757413633268
+          modified: 1757415971247
+          isPrivate: false
+          description: ""
+          sortKey: -1756808430113.25
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/10.3.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: alunos
+    meta:
+      id: fld_53f8814c57754a6c98b19a08ebe93ea4
+      created: 1756808422436
+      modified: 1756808422436
+      sortKey: -1756808422436
+      description: ""
+  - url: http://localhost:3002/students
+    name: Consulta de alunos
+    meta:
+      id: req_7c862fd3192a4de39d19007e026deecb
+      created: 1746615375180
+      modified: 1756808436075
+      isPrivate: false
+      description: ""
+      sortKey: -1756808420278.25
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/10.3.1
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3002/students
+    name: Novo aluno
+    meta:
+      id: req_0ff019ed0a3e4f6a9e924c53e26d10fd
+      created: 1748430811347
+      modified: 1756808432915
+      isPrivate: false
+      description: ""
+      sortKey: -1756808418120.5
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"rm": 111,
+        	"nome": "Chaves",
+        	"curso": "M-Tec Informática",
+        	"serie": 3
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.1.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1746614586138
+    modified: 1746614586138
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1746614586021
+    modified: 1756813205952
+    isPrivate: false
+  data:
+    baseUrl: http://localhost:3001

@@ -31,6 +31,12 @@ class TeachersRepositoryInMemory {
         )
         return teachersFound
     }
+    findByAcceptGuidance () {
+        const teachersFound = teachersTable.filter(
+            teacher => teacher.aceitaOrientar
+        )
+        return teachersFound
+    }
 }
 
 module.exports = { TeachersRepositoryInMemory }

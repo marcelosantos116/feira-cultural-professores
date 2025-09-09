@@ -24,7 +24,7 @@
 
 # [X] FCP-02: Deve ser possível listar os professores cadastrados no sistema por disciplina.
 
-# [] FCP-03: Deve ser possível listar os professores cadastrados no sistema por aceite de orientação.
+# [X] FCP-03: Deve ser possível listar os professores cadastrados no sistema por aceite de orientação.
 
 # [X] FCP-04: Deve ser possível listar os professores cadastrados no sistema por aceite de avaliação.
 
